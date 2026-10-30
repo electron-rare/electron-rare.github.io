@@ -37,7 +37,7 @@ export function About() {
               J&apos;interviens seul quand le cœur du sujet est électronique. Quand le projet devient multi-technique, je m&apos;appuie sur les partenaires adaptés pour assembler le bon périmètre : mécanique, fabrication, logiciel, intégration, scénographie ou formation.
             </p>
             <p className="mb-0 mt-3 studio-muted">
-              Secteurs : industrie, installations techniques, scène, énergie, transport, audio, dispositifs hybrides. Retours de terrain sur le <a href="https://blog.saillant.cc" target="_blank" rel="noopener noreferrer" className="studio-link">blog technique</a>. Formations sur la <a href={withSiteBase('/formation/')} className="studio-link">page formation</a>.
+              Secteurs : industrie, installations techniques, scène, énergie, transport, audio, dispositifs hybrides. Formations sur la <a href={withSiteBase('/formation/')} className="studio-link">page formation</a>.
             </p>
             <p className="mb-0 mt-3 studio-muted" style={{ fontSize: '0.85em', opacity: 0.85 }}>
               Assuré RC Pro · NDA sur demande

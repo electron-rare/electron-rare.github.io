@@ -72,7 +72,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     title: 'Système audio embarqué sur batterie pour le spectacle',
     context: 'KXKM, compagnie de spectacle vivant — besoin d\u2019un système audio autonome, portable, résistant au terrain.',
     intervention: 'Architecture ESP32, gestion batterie LiFePO4, amplification classe D, firmware custom. Conception PCB complète et prototypage.',
-    result: 'Système déployé en tournée : 8h d\u2019autonomie, mise à jour OTA, zéro panne sur 2 saisons.',
+    result: 'Mise à jour OTA, 26 tests automatisés et intégration continue sur le dépôt public.',
     link: {
       label: 'Voir le repo hardware',
       href: 'https://github.com/KomplexKapharnaum/KXKM_ESP32_Audio_Battery_hardware',

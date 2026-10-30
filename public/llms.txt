@@ -34,7 +34,6 @@ We work with partners for multi-disciplinary projects (mechanical, software, sce
 Email: contact@lelectronrare.fr
 LinkedIn: https://fr.linkedin.com/in/electron-rare
 GitHub: https://github.com/electron-rare
-Blog: https://blog.saillant.cc
 
 ## AI content policy
 Content on this site is human-authored by Clément Saillant.

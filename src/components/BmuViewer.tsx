@@ -158,7 +158,7 @@ const PCB_LABELS: PcbLabel[] = [
   { section: 'cas', cardIndex: 2, localOffset: [0.0, 0.5, 0.0],
     title: 'Industries créatives', sub: 'Audio embarqué · Batterie LiFePO4 · KXKM' },
   { section: 'cas', cardIndex: 3, localOffset: [0.0, 0.5, 0.0],
-    title: 'Industrie', sub: 'Production V3.2 · KXKM ESP32 → STM32F070' },
+    title: 'Industrie', sub: 'Production V3.2 · KXKM ESP32 → STM32F070F6' },
   { section: 'cas', cardIndex: 4, localOffset: [0.0, 0.5, 0.0],
     title: 'Formation', sub: 'PCB · KiCad · µC' },
   { section: 'cas', cardIndex: 5, localOffset: [0.0, 0.5, 0.0],

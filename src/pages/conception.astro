@@ -106,20 +106,20 @@
 
     <div class="card">
       <p class="card-t" style="color:#5bd1d8">Battery Parallelator — KXKM</p>
-      <p class="card-desc">Système de gestion parallèle de 4 batteries LiFePO4 pour le spectacle vivant. Conception complète KiCad : carte BMU, 4 cartes Mosfet Switch, carte I2C Repeater. Firmware ESP32, supervision I2C, protection thermique.</p>
-      <p class="card-del" style="color:#5bd1d8;">→ 8h autonomie · OTA · 0 panne sur 2 saisons</p>
+      <p class="card-desc">Système de mise en parallèle de packs LiFePO4 (jusqu'à 32 packs 24-30 V) pour le spectacle vivant. Conception complète KiCad : carte BMU, cartes Mosfet Switch, carte I2C Repeater. Logiciel embarqué ESP32-S3 (ESP-IDF 5.4), supervision I2C, mesure courant/tension par INA226.</p>
+      <p class="card-del" style="color:#5bd1d8;">→ Mise à jour OTA · 26 tests automatisés · intégration continue</p>
     </div>
 
     <div class="card">
-      <p class="card-t" style="color:#a78bfa">HypnoLED — Contrôle LED embarqué</p>
-      <p class="card-desc">Carte de contrôle LED haute densité pour installations scéniques. Architecture multi-cartes, protocole DMX/Art-Net, topologie bus, alimentation distribuée. PCB 4 couches KiCad.</p>
-      <p class="card-del" style="color:#a78bfa;">→ 512 canaux DMX · Latence &lt;1ms · Déployé en tournée</p>
+      <p class="card-t" style="color:#a78bfa">HypnoLED — carte audio vers LED (en conception)</p>
+      <p class="card-desc">Carte de pilotage de LED à partir d'un signal audio, pour installations scéniques. Travail en cours : schéma et PCB KiCad.</p>
+      <p class="card-del" style="color:#a78bfa;">→ Carte en conception — aucun déploiement à ce jour</p>
     </div>
 
     <div class="card">
       <p class="card-t" style="color:#34d399">Télémétrie ESP32 — Monitoring énergie</p>
-      <p class="card-desc">Système de supervision terrain avec ESP32 : mesure courant/tension, transmission MQTT, dashboard temps réel. Capteurs INA226, connectivité WiFi, boîtier IP65.</p>
-      <p class="card-del" style="color:#34d399;">→ Autonomie 6 mois sur batterie · Dashboard Grafana</p>
+      <p class="card-desc">Système de supervision terrain avec ESP32 : mesure courant/tension, transmission MQTT, tableau de bord temps réel. Capteurs INA226, connectivité WiFi.</p>
+      <p class="card-del" style="color:#34d399;">→ Télémétrie InfluxDB / Grafana</p>
     </div>
 
     <h2>Domaines d'intervention</h2>
@@ -130,6 +130,6 @@
     </div>
   </main>
 
-  <div class="footer">© 2026 Clément Saillant — L'électron rare · <a href="https://blog.saillant.cc" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.3);">Blog</a> · <a href="https://fr.linkedin.com/in/electron-rare" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.3);">LinkedIn</a> · <a href="https://github.com/electron-rare/" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.3);">GitHub</a></div>
+  <div class="footer">© 2026 Clément Saillant — L'électron rare · <a href="https://fr.linkedin.com/in/electron-rare" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.3);">LinkedIn</a> · <a href="https://github.com/electron-rare/" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.3);">GitHub</a></div>
 </body>
 </html>

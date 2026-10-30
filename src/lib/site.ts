@@ -55,7 +55,7 @@ export function stripSiteBase(pathname: string) {
 export const SITE_META = {
   title: "Systèmes électroniques spécifiques | L'électron rare",
   description:
-    "Conception, mise au point et fiabilisation de systèmes électroniques spécifiques. Électronique, automatisme, énergie, stockage, instrumentation et projets multi-techniques.",
+    "Conception électronique sur mesure : cartes KiCad, prototypage, logiciel embarqué ESP32 et STM32 pour le spectacle vivant et les industries créatives.",
   ogDescription:
     "L'Électron Rare conçoit et fiabilise des systèmes électroniques spécifiques en électronique, automatisme, énergie et stockage, avec les partenaires adaptés quand le projet devient multi-technique.",
   twitterDescription:
