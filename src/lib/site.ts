@@ -53,20 +53,18 @@ export function stripSiteBase(pathname: string) {
 }
 
 export const SITE_META = {
-  title: "Systèmes électroniques spécifiques | L'électron rare",
+  title: "Réalisations en systèmes électroniques | L'Électron Rare",
   description:
-    "Conception électronique sur mesure : cartes KiCad, prototypage, logiciel embarqué ESP32 et STM32 pour le spectacle vivant et les industries créatives.",
+    "Réalisations de L'Électron Rare : cartes KiCad, prototypes et logiciel embarqué ESP32 et STM32 pour le spectacle vivant et les industries créatives.",
   ogDescription:
-    "L'Électron Rare conçoit et fiabilise des systèmes électroniques spécifiques en électronique, automatisme, énergie et stockage, avec les partenaires adaptés quand le projet devient multi-technique.",
+    "Réalisations de L'Électron Rare : systèmes électroniques spécifiques en électronique, automatisme, énergie et stockage.",
   twitterDescription:
-    "Électronique, automatisme, énergie, stockage : systèmes spécifiques, mise au point et coordination multi-technique avec les bons partenaires.",
+    "Électronique, automatisme, énergie, stockage : réalisations et projets.",
   ogImagePath: 'assets/og-cover.jpg',
   themeColor: '#5bd1d8',
-  keywords: 'systèmes électroniques spécifiques, conception électronique sur mesure, prototype électronique, PCB KiCad, automatisme industriel, ESP32, STM32, IoT embarqué, formation électronique, énergie stockage batterie, CEM EMC, spectacle vivant DMX, consultant électronique France, IA embarquée, intelligence artificielle électronique',
+  keywords: 'systèmes électroniques spécifiques, prototype électronique, PCB KiCad, automatisme industriel, ESP32, STM32, IoT embarqué, énergie stockage batterie, CEM EMC, spectacle vivant DMX, IA embarquée, intelligence artificielle électronique',
   author: 'Clément Saillant',
   locale: 'fr_FR'
 } as const;
 
 export const SITE_OG_IMAGE_URL = new URL(SITE_META.ogImagePath, PUBLIC_SITE_ROOT_URL).href;
-
-export const GTM_CONTAINER_ID_DEFAULT = 'GTM-5SLM67QF';

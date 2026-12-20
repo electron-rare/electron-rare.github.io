@@ -54,8 +54,7 @@ export function Hero() {
           </p>
 
           <p className="figma-lab-copy hero-copy-reveal hero-copy-reveal--lead">
-            Votre projet demande plus qu&apos;une carte standard ou un simple conseil ponctuel ?<br />
-            L&apos;Électron Rare conçoit, met au point et fiabilise des systèmes électroniques spécifiques, des automatismes et des ensembles liés à l&apos;énergie, au stockage et à l&apos;optimisation terrain, en mobilisant les bons partenaires quand le projet devient multi-technique.
+            Réalisations choisies de L&apos;Électron Rare : conception, mise au point et fiabilisation de systèmes électroniques spécifiques, d&apos;automatismes et d&apos;ensembles liés à l&apos;énergie, au stockage et à l&apos;optimisation terrain.
           </p>
 
           <div className="figma-lab-cta-row">
@@ -64,7 +63,7 @@ export function Hero() {
               {...trackAttrs(TRACK_EVENTS.ctaHeroContact, '#contact')}
               className="figma-lab-pill figma-lab-pill--primary"
             >
-              Discuter de votre projet
+              Contact
             </a>
           </div>
         </article>

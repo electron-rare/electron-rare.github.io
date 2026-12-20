@@ -11,44 +11,6 @@ export const ABOUT_FAMILIES = [
   'Montages multi-techniques avec partenaires : mécanique, fabrication, logiciel, intégration, scénographie et formation selon le bon périmètre.'
 ] as const;
 
-export type SprintStatus = 'trace' | 'bench' | 'run';
-
-export type SprintCard = {
-  title: string;
-  window: string;
-  status: SprintStatus;
-  progress: number;
-  objective: string;
-  deliverables: string[];
-};
-
-export const SPRINT_CARDS: SprintCard[] = [
-  {
-    title: 'Diagnostic',
-    window: '1 à 2 semaines',
-    status: 'trace',
-    progress: 28,
-    objective: 'Analyser votre besoin, identifier les sous-systèmes critiques et livrer une carte de faisabilité.',
-    deliverables: ['analyse de faisabilité', 'risques identifiés', 'plan d\u2019action']
-  },
-  {
-    title: 'Prototype',
-    window: '4 à 6 semaines',
-    status: 'bench',
-    progress: 55,
-    objective: 'Concevoir et tester un prototype fonctionnel : schéma, PCB, firmware, mesures et validation.',
-    deliverables: ['prototype testé', 'mesures documentées', 'go/no-go argumenté']
-  },
-  {
-    title: 'Mission complète',
-    window: '2 à 6 mois',
-    status: 'run',
-    progress: 100,
-    objective: 'Développement complet jusqu\u2019au produit industrialisable : itérations, tests terrain, documentation et transfert.',
-    deliverables: ['livrables par lot', 'dossier de production', 'transfert clé en main']
-  }
-];
-
 export type CaseStudy = {
   tag: string;
   color: 'cyan' | 'vio' | 'amber';

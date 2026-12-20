@@ -9,7 +9,7 @@ import { BmuViewer } from '@/components/BmuViewer';
   <title>L'électron rare — Systèmes électroniques spécifiques</title>
   <meta name="description" content="Conception électronique sur mesure : cartes KiCad, prototypage, logiciel embarqué ESP32 et STM32 pour le spectacle vivant et les industries créatives." />
   <meta property="og:title" content="L'électron rare — Systèmes électroniques spécifiques" />
-  <meta property="og:description" content="Conception, mise au point et fiabilisation de systèmes électroniques spécifiques. Consulting et formation." />
+  <meta property="og:description" content="Conception, mise au point et fiabilisation de systèmes électroniques spécifiques. Réalisations et projets." />
   <meta property="og:image" content="https://www.lelectronrare.fr/assets/og-cover.jpg" />
   <meta property="og:url" content="https://www.lelectronrare.fr/preview/" />
   <meta property="og:type" content="website" />
@@ -29,7 +29,7 @@ import { BmuViewer } from '@/components/BmuViewer';
     "email": "contact@lelectronrare.fr",
     "founder": { "@type": "Person", "name": "Clément Saillant" },
     "areaServed": "France",
-    "serviceType": ["Conception électronique", "Formation PCB et embarqué", "Consulting technique", "Automatisme industriel"],
+    "serviceType": ["Conception électronique", "Automatisme industriel"],
     "sameAs": ["https://fr.linkedin.com/in/electron-rare", "https://github.com/electron-rare/"]
   }
   </script>
@@ -168,7 +168,7 @@ import { BmuViewer } from '@/components/BmuViewer';
         <span class="hl3">spécifiques</span>
       </h1>
       <p class="hero-s">électronique · automatisme · énergie</p>
-      <p class="hero-s2">Conception · Mise au point · Fiabilisation · Consulting · Formation</p>
+      <p class="hero-s2">Conception · Mise au point · Fiabilisation · Réalisations</p>
     </div>
   </div>
 
@@ -228,12 +228,6 @@ import { BmuViewer } from '@/components/BmuViewer';
 
   <div class="inf">L'électron rare · Clément Saillant</div>
 
-  <!-- GTM for A/B tracking -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!=='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5SLM67QF');
-  </script>
-
   <script>
     const prog = document.getElementById('prog');
     const dots = [...document.querySelectorAll('.dot')];
@@ -264,15 +258,6 @@ import { BmuViewer } from '@/components/BmuViewer';
         const p = parseFloat(d.getAttribute('data-p') || '0');
         const max = document.documentElement.scrollHeight - window.innerHeight;
         window.scrollTo({ top: Math.round(max * p), behavior: 'smooth' });
-      });
-    });
-
-    // GA4 tracking
-    document.querySelectorAll('a[href]').forEach(a => {
-      a.addEventListener('click', () => {
-        const label = a.textContent?.trim() || a.getAttribute('href') || '';
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({ event: 'click', event_category: 'navigation', event_label: label, da_variant: 'preview', page_path: '/preview/' });
       });
     });
 

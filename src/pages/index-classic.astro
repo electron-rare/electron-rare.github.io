@@ -6,7 +6,6 @@ import SiteHeader from '@/components/SiteHeader.astro';
 import { Hero } from '@/components/sections/Hero';
 import { About } from '@/components/sections/About';
 import { CaseStudies } from '@/components/sections/CaseStudies';
-import { GraphicSprints } from '@/components/sections/GraphicSprints';
 import Contact from '@/components/sections/Contact.astro';
 import Faq from '@/components/sections/Faq.astro';
 import { withSiteBase } from '@/lib/site';
@@ -19,7 +18,6 @@ const formationHref = withSiteBase('/formation/');
 const mentionsHref = withSiteBase('/mentions-legales/');
 const headerItems = [
   { href: '#a-propos', label: 'Approche' },
-  { href: '#graphic-sprints-title', label: 'Missions' },
   { href: formationHref, label: 'Formation' },
   { href: '#faq', label: 'FAQ' },
   { href: '#contact', label: 'Contact', desktopOnly: true }
@@ -53,11 +51,6 @@ const description = isLaunched
           <CaseStudies />
         </div>
       </section>
-      <section class="structure-grid structure-grid--sprints" data-reveal>
-        <div class="structure-cell structure-cell--sprints">
-          <GraphicSprints />
-        </div>
-      </section>
       <section class="structure-grid structure-grid--faq" data-reveal>
         <div class="structure-cell structure-cell--faq">
           <Faq />
@@ -77,7 +70,6 @@ const description = isLaunched
         </div>
         <nav aria-label="Ressources" class="footer-links footer-links--single-rail">
           <a href="#a-propos" class="footer-link">Approche</a>
-          <a href="#graphic-sprints-title" class="footer-link">Missions</a>
           <a href={formationHref} class="footer-link">Formation</a>
           <a href="#faq" class="footer-link">FAQ</a>
           <a href="#contact" class="footer-link">Contact</a>

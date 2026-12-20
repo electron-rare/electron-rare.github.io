@@ -3,7 +3,6 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import '@/styles/global.css';
 import { About } from '@/components/sections/About';
 import { CaseStudies } from '@/components/sections/CaseStudies';
-import { GraphicSprints } from '@/components/sections/GraphicSprints';
 import Contact from '@/components/sections/Contact.astro';
 import Faq from '@/components/sections/Faq.astro';
 import { withSiteBase } from '@/lib/site';
@@ -22,7 +21,6 @@ const mentionsHref = withSiteBase('/mentions-legales/');
       <ul class="static-nav-list" role="list">
         <li><a href="#a-propos">Approche</a></li>
         <li><a href="#cas-concrets">Cas concrets</a></li>
-        <li><a href="#missions">Missions</a></li>
         <li><a href={formationHref}>Formation</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#contact" class="static-cta">Contact</a></li>
@@ -71,11 +69,6 @@ const mentionsHref = withSiteBase('/mentions-legales/');
       </div>
     </section>
 
-    <!-- SPRINTS -->
-    <section id="missions" class="static-section" aria-labelledby="sprints-title">
-      <GraphicSprints />
-    </section>
-
     <!-- FAQ -->
     <section id="faq" class="static-section" aria-labelledby="faq-title">
       <Faq />
@@ -94,7 +87,6 @@ const mentionsHref = withSiteBase('/mentions-legales/');
       <p class="static-footer-contact">Contact : <a href="https://fr.linkedin.com/in/electron-rare">LinkedIn</a> · <a href="mailto:contact@lelectronrare.fr">contact@lelectronrare.fr</a></p>
       <nav aria-label="Liens de pied de page" class="static-footer-links">
         <a href="#a-propos">Approche</a>
-        <a href="#missions">Missions</a>
         <a href={formationHref}>Formation</a>
         <a href="#faq">FAQ</a>
         <a href="https://github.com/electron-rare/">GitHub</a>

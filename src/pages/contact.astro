@@ -157,7 +157,6 @@ Contraintes (délai, budget) :"></textarea>
         if (!res.ok) throw new Error('Erreur serveur');
         form.style.display = 'none';
         successEl.style.display = 'block';
-        if (typeof gtag === 'function') gtag('event', 'contact_form_submit', { need_type: data.needType });
       } catch (err) {
         errEl.textContent = 'Erreur lors de l\'envoi. Essayez par email : contact@lelectronrare.fr';
         errEl.style.display = 'block';
