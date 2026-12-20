@@ -6,11 +6,10 @@ import { TRACK_EVENTS, trackAttrs } from '@/lib/tracking';
 
 const DEFAULT_MESSAGE = `Bonjour Clément,
 
-J'ai un projet / besoin autour d'un système électronique spécifique.
+Je vous écris à propos de :
 
 Contexte :
-Ce que j'attends :
-Contraintes (délai, budget) :`;
+Message :`;
 
 // All contact goes through CRM form — no mailto
 ---
@@ -91,12 +90,12 @@ Contraintes (délai, budget) :`;
             </div>
 
             <div class="contact-minitel-field">
-              <label for="contact-form-need-type" class="contact-minitel-label">Type de besoin</label>
+              <label for="contact-form-need-type" class="contact-minitel-label">Sujet</label>
               <select id="contact-form-need-type" class="contact-minitel-select" required>
-                <option value="" selected disabled>Choisir le type de besoin</option>
-                <option value="technique">Projet technique</option>
+                <option value="" selected disabled>Choisir un sujet</option>
+                <option value="realisation">Une réalisation</option>
                 <option value="formation">Formation</option>
-                <option value="mixte">Projet mixte</option>
+                <option value="autre">Autre</option>
               </select>
             </div>
 
@@ -172,11 +171,10 @@ Contraintes (délai, budget) :`;
   const CRM_INTAKE_ENDPOINT = 'https://api.lelectronrare.fr/api/submit-lead';
   const DEFAULT_MESSAGE = `Bonjour Clément,
 
-J'ai un projet / besoin autour d'un système électronique spécifique.
+Je vous écris à propos de :
 
 Contexte :
-Ce que j'attends :
-Contraintes (délai, budget) :`;
+Message :`;
 
   const trackingWindow = window as Window & { dataLayer?: Array<Record<string, unknown>> };
 

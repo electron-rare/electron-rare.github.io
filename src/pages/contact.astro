@@ -5,7 +5,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact | L'électron rare</title>
+  <title>Contact | L'Électron Rare</title>
   <meta name="description" content="Parlons de votre projet électronique. Premier échange sans engagement." />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <style>
@@ -53,24 +53,23 @@
 </head>
 <body>
   <header class="site-hdr">
-    <div class="hdr-left"><a href="/"><img src="/assets/brand/logo-mark.svg" alt="" class="hdr-logo" /><span class="hdr-name">L'électron rare</span></a></div>
+    <div class="hdr-left"><a href="/"><img src="/assets/brand/logo-mark.svg" alt="" class="hdr-logo" /><span class="hdr-name">L'Électron Rare</span></a></div>
     <nav class="hdr-nav">
-      <a href="/conception/" class="hdr-link">Conception</a>
+      <a href="/conception/" class="hdr-link">Réalisations</a>
       <a href="/formation/" class="hdr-link">Formation</a>
-      <a href="/consulting/" class="hdr-link">Consulting</a>
       <a href="/contact/" class="hdr-cta active">Contact</a>
     </nav>
     <button class="burger" id="burger-btn" aria-label="Menu">☰</button>
   </header>
   <div class="mobile-menu" id="mobile-menu">
     <button class="close-btn" id="close-menu">✕</button>
-    <a href="/">Accueil</a><a href="/conception/">Conception</a><a href="/formation/">Formation</a><a href="/consulting/">Consulting</a><a href="/contact/">Contact</a>
+    <a href="/">Accueil</a><a href="/conception/">Réalisations</a><a href="/formation/">Formation</a><a href="/contact/">Contact</a>
   </div>
   <script>document.getElementById('burger-btn')?.addEventListener('click',()=>document.getElementById('mobile-menu')?.classList.add('open'));document.getElementById('close-menu')?.addEventListener('click',()=>document.getElementById('mobile-menu')?.classList.remove('open'));</script>
 
   <main class="content">
     <h1>Parlons de votre projet</h1>
-    <p class="sub">Décrivez votre besoin en quelques lignes — premier échange sans engagement.</p>
+    <p class="sub">Un message en quelques lignes suffit.</p>
 
     <form id="contact-form">
       <label for="name">Nom *</label>
@@ -85,33 +84,32 @@
       <label for="org">Organisation</label>
       <input type="text" id="org" name="organization" placeholder="Entreprise / École / Association" />
 
-      <label for="need">Type de besoin *</label>
+      <label for="need">Sujet *</label>
       <select id="need" name="needType" required>
         <option value="">Choisir...</option>
-        <option value="conception">Projet technique / Conception</option>
+        <option value="realisation">Une réalisation</option>
         <option value="formation">Formation</option>
-        <option value="consulting">Consulting / Audit</option>
-        <option value="mixte">Projet mixte</option>
+        <option value="autre">Autre</option>
       </select>
 
       <script>
-        // Préremplir selon la page d'origine (?from=conception|formation|consulting)
+        // Préremplir selon la page d'origine (?from=conception|formation)
         const params = new URLSearchParams(window.location.search);
         const from = params.get('from');
         if (from) {
           const sel = document.getElementById('need');
-          if (sel) sel.value = from;
+          const map = { conception: 'realisation', formation: 'formation' };
+          if (sel && map[from]) sel.value = map[from];
         }
       </script>
 
       <label for="message">Message *</label>
       <textarea id="message" name="message" required placeholder="Bonjour Clément,
 
-J'ai un projet / besoin autour d'un système électronique spécifique.
+Je vous écris à propos de :
 
 Contexte :
-Ce que j'attends :
-Contraintes (délai, budget) :"></textarea>
+Message :"></textarea>
 
       <div class="consent">
         <input type="checkbox" id="consent" required />
@@ -133,7 +131,7 @@ Contraintes (délai, budget) :"></textarea>
     </div>
   </main>
 
-  <div class="footer">© 2026 Clément Saillant — L'électron rare · <a href="https://fr.linkedin.com/in/electron-rare" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.3);">LinkedIn</a> · <a href="https://github.com/electron-rare/" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.3);">GitHub</a></div>
+  <div class="footer">© 2026 Clément Saillant — L'Électron Rare · <a href="https://fr.linkedin.com/in/electron-rare" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.3);">LinkedIn</a> · <a href="https://github.com/electron-rare/" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.3);">GitHub</a></div>
 
   <script>
     const form = document.getElementById('contact-form');

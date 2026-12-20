@@ -1,0 +1,21 @@
+# Image for www.lelectronrare.fr on photon (container electron-rare-site).
+# The repo config targets Cloudflare; this build swaps in the Node
+# adapter in standalone mode, as the October 2026 image did.
+FROM node:22-alpine AS builder
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci --no-audit --no-fund
+COPY . .
+RUN sed -i 's/adapter: cloudflare()/adapter: node({ mode: "standalone" })/' astro.config.mjs \
+ && grep -q 'adapter: node({ mode: "standalone" })' astro.config.mjs
+ENV PUBLIC_SITE_URL=https://www.lelectronrare.fr/
+RUN npm run build:external
+
+FROM node:22-alpine
+WORKDIR /app
+COPY --from=builder /app/dist ./dist
+COPY --from=builder /app/node_modules ./node_modules
+ENV HOST=0.0.0.0 PORT=4321
+EXPOSE 4321
+HEALTHCHECK --interval=30s --timeout=3s CMD wget -qO- http://127.0.0.1:4321/ || exit 1
+CMD ["node", "dist/server/entry.mjs"]

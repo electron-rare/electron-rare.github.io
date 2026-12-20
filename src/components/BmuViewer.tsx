@@ -90,7 +90,7 @@ const SECTIONS: Section[] = [
     targetShift: [-0.85, 0.45, 0],
     focus: 0, explode: 0 },
   // 2e. HAUT — tuile card-local [0.3, 0, -0.45] → Rx(-π/2) → [0.3, -0.45, 0]
-  { id: 'exp-consulting', start: 0.31, end: 0.34,
+  { id: 'exp-transfert', start: 0.31, end: 0.34,
     camOffset: [-0.2, 0.35, 0.3], camOffsetEnd: [0.1, 0.3, 0.2],
     targetShift: [0.3, -0.45, 0],
     focus: 0, explode: 0 },
@@ -152,8 +152,8 @@ const PCB_LABELS: PcbLabel[] = [
   { section: 'exp-dispositifs', cardIndex: 0, localOffset: [-0.85, 0.005, 0.45],
     title: 'Dispositifs pour le réel', sub: 'Audio · LED · Scène · Robustesse terrain' },
   // 5. HAUT — centre-haut BMU
-  { section: 'exp-consulting', cardIndex: 0, localOffset: [0.3, 0.005, -0.45],
-    title: 'Consulting & Formation', sub: 'Audit · Transfert · Pédagogie · Projet' },
+  { section: 'exp-transfert', cardIndex: 0, localOffset: [0.3, 0.005, -0.45],
+    title: 'Réalisations & Formation', sub: 'Cartes · Firmware · Pédagogie · Projet' },
   // 6-9. CAS — les 4 tuiles visibles en même temps, sous l image/video sur la face bottom des mosfets
   { section: 'cas', cardIndex: 2, localOffset: [0.0, 0.5, 0.0],
     title: 'Industries créatives', sub: 'Audio embarqué · Batterie LiFePO4 · KXKM' },
@@ -162,7 +162,7 @@ const PCB_LABELS: PcbLabel[] = [
   { section: 'cas', cardIndex: 4, localOffset: [0.0, 0.5, 0.0],
     title: 'Formation', sub: 'PCB · KiCad · µC' },
   { section: 'cas', cardIndex: 5, localOffset: [0.0, 0.5, 0.0],
-    title: 'Service', sub: 'Mise en service · Maintenance · Support terrain' },
+    title: 'Terrain', sub: 'Mise en service · Maintenance · Retour d\'expérience' },
   // 9. Conception — Mosfet #1 (card 2)
   { section: 'formats', cardIndex: 2, localOffset: [0.0, 0.005, 0.0],
     title: 'Conception', sub: 'Schéma · PCB · Firmware · Validation',
@@ -171,10 +171,10 @@ const PCB_LABELS: PcbLabel[] = [
   { section: 'formats', cardIndex: 3, localOffset: [0.0, 0.005, 0.0],
     title: 'Formation', sub: 'PCB · KiCad · µC · Soudure',
     href: '/formation/' },
-  // 11. Consulting — Mosfet #3 (card 4)
+  // 11. Contact — Mosfet #3 (card 4)
   { section: 'formats', cardIndex: 4, localOffset: [0.0, 0.005, 0.0],
-    title: 'Consulting', sub: 'Audit · Diagnostic · Transfert',
-    href: '/consulting/' },
+    title: 'Contact', sub: 'Échanger sur une réalisation',
+    href: '/contact/' },
   // 12. Contact — sur BMU (card 0)
   { section: 'contact', cardIndex: 0, localOffset: [0.0, 0.005, 0.0],
     title: 'Parlons de votre projet', sub: 'Premier échange sans engagement',
