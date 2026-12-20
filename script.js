@@ -162,30 +162,4 @@
   window.addEventListener('scroll', updateActiveNav, { passive: true });
   window.addEventListener('resize', updateActiveNav);
 
-  function pushEvent(eventName, destination) {
-    if (!eventName) {
-      return;
-    }
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({
-      event: eventName,
-      event_category: 'engagement',
-      event_label: eventName,
-      destination: destination || 'unknown'
-    });
-  }
-
-  var trackEls = document.querySelectorAll('[data-track]');
-  for (var t = 0; t < trackEls.length; t += 1) {
-    trackEls[t].addEventListener('click', function () {
-      var destination = this.getAttribute('data-destination') || this.getAttribute('href') || 'unknown';
-      var eventName = this.getAttribute('data-track');
-      var legacyName = this.getAttribute('data-track-legacy');
-
-      pushEvent(eventName, destination);
-      if (legacyName) {
-        pushEvent(legacyName, destination);
-      }
-    });
-  }
 })();
