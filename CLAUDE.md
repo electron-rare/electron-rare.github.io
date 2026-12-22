@@ -58,7 +58,7 @@ The main differentiating feature — a scroll-driven 3D PCB viewer on the `/prev
 
 ### CRM Integration
 
-Contact form submits to Frappe CRM via `src/pages/api/submit-lead.ts`. Requires `FRAPPE_URL`, `FRAPPE_API_KEY`, `FRAPPE_API_SECRET` env vars (set in `infra/.env`).
+Contact form submits to Frappe CRM via `src/pages/api/submit-lead.ts`. Requires `FRAPPE_URL`, `FRAPPE_API_KEY`, `FRAPPE_API_SECRET` env vars (set in `infra/.env`, copied from `infra/.env.example` and never committed).
 
 ## CI/CD
 
