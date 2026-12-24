@@ -1,4 +1,4 @@
-# Image for www.lelectronrare.fr on photon (container electron-rare-site).
+# Image for www.lelectronrare.fr (container electron-rare-site).
 # The repo config targets Cloudflare; this build swaps in the Node
 # adapter in standalone mode, as the October 2026 image did.
 FROM node:22-alpine AS builder

@@ -4,8 +4,8 @@ set -euo pipefail
 
 LOCAL_DIR="${1:-dist}"
 FTP_URL="${FTP_URL:-}"
-FTP_HOST="${FTP_HOST:-ftp.cluster129.hosting.ovh.net}"
-FTP_USER="${FTP_USER:-ecobsoleiq}"
+FTP_HOST="${FTP_HOST:-}"
+FTP_USER="${FTP_USER:-}"
 FTP_PORT="${FTP_PORT:-21}"
 FTP_REMOTE_DIR="${FTP_REMOTE_DIR:-/www}"
 FTP_ENV_FILE="${FTP_ENV_FILE:-.env.ftp}"
@@ -52,7 +52,6 @@ fi
 if [[ "$FTP_REMOTE_DIR" == /home/* ]]; then
   echo "Refusing FTP sync to an absolute server filesystem path: '$FTP_REMOTE_DIR'."
   echo "On OVH FTP, use the chrooted path instead: '/www' or '/www/<subdir>'."
-  echo "Example: SFTP uses '/home/ecobsoleiq/www', but FTP must use '/www'."
   exit 1
 fi
 
@@ -60,6 +59,11 @@ if [[ "$FTP_REMOTE_DIR" == "/" && "${ALLOW_FTP_ROOT_SYNC:-0}" != "1" ]]; then
   echo "Refusing FTP sync to '/'."
   echo "Set FTP_REMOTE_DIR='/www' (recommended for OVH web hosting)."
   echo "If you really need root sync, set ALLOW_FTP_ROOT_SYNC=1."
+  exit 1
+fi
+
+if [[ -z "$FTP_HOST" || -z "$FTP_USER" ]]; then
+  echo "Missing FTP_HOST or FTP_USER (.env.ftp is only read when FTP_PASS is unset)."
   exit 1
 fi
 
