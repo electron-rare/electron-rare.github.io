@@ -40,7 +40,7 @@ if [[ -z "$FTP_REMOTE_DIR" ]]; then
 fi
 
 if [[ -z "$FTP_HOST" || -z "$FTP_USER" ]]; then
-  echo "Missing FTP_HOST or FTP_USER."
+  echo "Missing FTP_HOST or FTP_USER (.env.ftp is only read when FTP_PASS is unset)."
   exit 1
 fi
 

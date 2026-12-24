@@ -63,7 +63,7 @@ if [[ "$FTP_REMOTE_DIR" == "/" && "${ALLOW_FTP_ROOT_SYNC:-0}" != "1" ]]; then
 fi
 
 if [[ -z "$FTP_HOST" || -z "$FTP_USER" ]]; then
-  echo "Missing FTP_HOST or FTP_USER."
+  echo "Missing FTP_HOST or FTP_USER (.env.ftp is only read when FTP_PASS is unset)."
   exit 1
 fi
 

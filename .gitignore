@@ -26,11 +26,8 @@ tmp/
 .figma-*.html
 
 # Dumps locaux de QA/preview (non source)
-artifacts/da-qa/
-artifacts/previews/
-artifacts/imagegen/
-artifacts/qa-test/*/responsive-v12-pass2/
-artifacts/qa-test/*/deploy-sftp-dryrun.txt
+artifacts/
+CLAUDE.md
 .env
 
 # wrangler files
