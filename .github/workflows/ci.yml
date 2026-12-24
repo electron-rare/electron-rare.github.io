@@ -36,11 +36,14 @@ jobs:
         continue-on-error: true
         run: npm run image:budget
 
-      - name: Notify ntfy on failure
+      - name: Notify on failure
         if: failure()
+        env:
+          NTFY_URL: ${{ secrets.NTFY_URL }}
         run: |
+          [ -n "$NTFY_URL" ] || exit 0
           curl -s -d "CI FAILED on ${{ github.ref_name }} @ $(date '+%H:%M') — ${{ github.sha }}" \
             -H "Title: ER github.io CI Failed" \
             -H "Priority: high" \
             -H "Tags: rotating_light" \
-            https://ntfy.saillant.cc/ops-alerts 2>/dev/null || true
+            "$NTFY_URL" 2>/dev/null || true

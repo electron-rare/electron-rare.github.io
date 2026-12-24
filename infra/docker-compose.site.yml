@@ -20,7 +20,7 @@ services:
       CRM_FALLBACK_URL: ${CRM_FALLBACK_URL:-}
       NODE_TLS_REJECT_UNAUTHORIZED: "0"
     extra_hosts:
-      - "tower.saillant.cc:192.168.0.120"
+      - "${CRM_EXTRA_HOST:-crm.invalid:127.0.0.1}"
     ports:
       - "127.0.0.1:4321:4321"
     networks:

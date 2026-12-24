@@ -3,9 +3,9 @@
 set -euo pipefail
 
 LOCAL_DIR="${1:-dist}"
-FTP_HOST="${FTP_HOST:-ftp.cluster129.hosting.ovh.net}"
-FTP_USER="${FTP_USER:-ecobsoleiq}"
-FTP_REMOTE_DIR="${FTP_REMOTE_DIR:-/home/ecobsoleiq/www}"
+FTP_HOST="${FTP_HOST:-}"
+FTP_USER="${FTP_USER:-}"
+FTP_REMOTE_DIR="${FTP_REMOTE_DIR:-}"
 FTP_ENV_FILE="${FTP_ENV_FILE:-.env.ftp}"
 FTP_PASS="${FTP_PASS:-}"
 FTP_URL="${FTP_URL:-}"
@@ -35,7 +35,13 @@ if [[ -n "$FTP_URL" ]]; then
 fi
 
 if [[ -z "$FTP_REMOTE_DIR" ]]; then
-  FTP_REMOTE_DIR="/home/ecobsoleiq/www"
+  echo "Missing FTP_REMOTE_DIR (absolute SFTP path)."
+  exit 1
+fi
+
+if [[ -z "$FTP_HOST" || -z "$FTP_USER" ]]; then
+  echo "Missing FTP_HOST or FTP_USER."
+  exit 1
 fi
 
 if [[ ! -d "$LOCAL_DIR" ]]; then

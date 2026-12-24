@@ -34,7 +34,6 @@ const ALLOWED_ORIGINS = new Set([
   'https://www.lelectronrare.fr',
   'https://lelectronrare.fr',
   'https://electron-rare.github.io',
-  'https://electron.saillant.cc',
 ]);
 
 function corsHeaders(origin: string | null): Record<string, string> {

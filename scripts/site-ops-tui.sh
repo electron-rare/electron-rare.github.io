@@ -3,8 +3,9 @@ set -euo pipefail
 
 SITE_SERVICE="electron-rare-site"
 TRAEFIK_SERVICE="zacus-traefik"
-COMPOSE_FILE="/root/electron-rare-site/infra/docker-compose.site.yml"
-LOG_DIR="/root/electron-rare-site/artifacts/ops"
+REPO_DIR="${REPO_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
+COMPOSE_FILE="${REPO_DIR}/infra/docker-compose.site.yml"
+LOG_DIR="${REPO_DIR}/artifacts/ops"
 LOG_FILE="$LOG_DIR/site-ops-tui.log"
 DOMAIN="${DOMAIN:-https://www.lelectronrare.fr}"
 SITE_BASE_PATH="${SITE_BASE_PATH:-}"
