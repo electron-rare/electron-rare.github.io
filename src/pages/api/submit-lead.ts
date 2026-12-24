@@ -66,7 +66,14 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
     });
   }
 
-  const MAIL_API_URL = process.env.MAIL_API_URL || 'http://mail-api:3200/api/mail/send';
+  const MAIL_API_URL = process.env.MAIL_API_URL;
+  if (!MAIL_API_URL) {
+    console.error('[submit-lead] MAIL_API_URL is not set');
+    return new Response(JSON.stringify({ error: 'send failed' }), {
+      status: 502,
+      headers: corsHeaders(origin),
+    });
+  }
   const MAIL_FROM = process.env.MAIL_FROM || 'contact@lelectronrare.fr';
   const MAIL_TO = process.env.MAIL_TO || 'contact@lelectronrare.fr';
 
